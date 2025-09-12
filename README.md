@@ -8,10 +8,9 @@ Application Source: [SampleMERNwithMicroservices](https://github.com/Unpredictab
 ## Table of Contents
 1. Project Overview
 2. Prerequisites
-3. Repository Structure
-4. Deployment Architecture
-5. Deployment Steps
-6. Screenshots & Documentation
+3. Deployment Architecture
+4. Deployment Steps
+5. Screenshots
 
 ---
 
@@ -33,26 +32,6 @@ The goal is to containerize the app, push images to a container registry, deploy
 - Helm (for ingress)
 - GitHub account and repository
 - Basic knowledge of Kubernetes and Azure
-
----
-
-## Repository Structure
-```bash
-SampleMERNwithMicroservices/
-├── backend/                  # Backend microservice(s)
-├── frontend/                 # Frontend React app
-├── k8s/                      # Kubernetes manifests
-│   ├── backend-deployment.yaml
-│   ├── frontend-deployment.yaml
-│   ├── mongo-statefulset.yaml
-│   ├── ingress.yaml
-│   └── namespace.yaml
-├── docs/
-│   ├── deployment-guide.md   # Step-by-step documentation
-│   └── screenshots/          # Screenshots of deployment
-├── .github/workflows/        # Optional CI/CD workflows
-└── README.md                 # This file
-```
 
 ---
 
