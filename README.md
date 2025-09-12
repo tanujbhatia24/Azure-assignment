@@ -114,7 +114,12 @@ kubectl get ingress -n mern
 
 ---
 
-License
+## Screenshot
+<img width="190" height="215" alt="image" src="https://github.com/user-attachments/assets/845f0c0f-fc90-479e-b14a-a8bacbe4616e" /><br>
+
+---
+
+## License
 
 This project is licensed under the MIT License.
 Feel free to use and modify for learning purposes.
